@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GameLand؛ دنیای اخبار، معرفی و ویدیوهای بازی">
+  <title>GameLand | دنیای بازی‌ها</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <span data-fa="به GameLand خوش آمدید!" data-en="Welcome to GameLand!">به GameLand خوش آمدید!</span>
+    <button class="lang-btn" id="langToggle" type="button">FA / EN</button>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GameLand home">
+      <span class="brand-icon">🎮</span>
+      <span><strong>Game<span>Land</span></strong><small>YOUR WORLD. YOUR GAMES. YOUR NEWS.</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#home" data-fa="خانه" data-en="Home">خانه</a>
+      <a href="#games" data-fa="معرفی بازی‌ها" data-en="Games">معرفی بازی‌ها</a>
+      <a href="#news" data-fa="اخبار" data-en="News">اخبار</a>
+      <a href="#videos" data-fa="ویدیوها" data-en="Videos">ویدیوها</a>
+      <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
+    </nav>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="جستجو در سایت..." data-placeholder-fa="جستجو در سایت..." data-placeholder-en="Search GameLand..."></label>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-fa="پایگاه خبری و سرگرمی بازی" data-en="GAMING NEWS & ENTERTAINMENT">پایگاه خبری و سرگرمی بازی</p>
+        <h1 data-fa="دنیای بازی‌ها<br>اینجا شروع می‌شود" data-en="YOUR GAMING<br>WORLD STARTS HERE">دنیای بازی‌ها<br>اینجا شروع می‌شود</h1>
+        <p data-fa="جدیدترین خبرها، معرفی بازی‌ها و دنیای گیمینگ را دنبال کن." data-en="Discover gaming news, game spotlights and the world of gaming.">جدیدترین خبرها، معرفی بازی‌ها و دنیای گیمینگ را دنبال کن.</p>
+        <a class="primary-btn" href="#games" data-fa="کشف بازی‌ها ←" data-en="EXPLORE GAMES →">کشف بازی‌ها ←</a>
+      </div>
+      <div class="hero-tag">GAMELAND <span> // LEVEL UP</span></div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-heading">
+        <div><p class="eyebrow">DISCOVER</p><h2 data-fa="بازی‌های محبوب" data-en="POPULAR GAMES">بازی‌های محبوب</h2></div>
+        <div class="filters">
+          <button class="filter active" data-filter="all" data-fa="همه" data-en="All">همه</button>
+          <button class="filter" data-filter="action" data-fa="اکشن" data-en="Action">اکشن</button>
+          <button class="filter" data-filter="adventure" data-fa="ماجراجویی" data-en="Adventure">ماجراجویی</button>
+          <button class="filter" data-filter="sports" data-fa="ورزشی" data-en="Sports">ورزشی</button>
+        </div>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-category="adventure" data-search="minecraft ماینکرفت">
+          <img src="images/minecraft.svg" alt="تصویر گرافیکی بازی Minecraft"><div class="card-body"><span class="tag">ADVENTURE</span><h3>Minecraft</h3><p data-fa="بساز، کشف کن و ماجراجویی کن." data-en="Build, explore and create your adventure.">بساز، کشف کن و ماجراجویی کن.</p><button class="text-btn details-btn" data-game="Minecraft" data-fa="جزئیات بازی ←" data-en="Game details →">جزئیات بازی ←</button></div>
+        </article>
+        <article class="game-card" data-category="action" data-search="gta v جی تی ای">
+          <img src="images/gtav.svg" alt="تصویر گرافیکی بازی GTA V"><div class="card-body"><span class="tag">ACTION</span><h3>Grand Theft Auto V</h3><p data-fa="ماجراجویی در شهری پر از داستان." data-en="An open-world city full of stories.">ماجراجویی در شهری پر از داستان.</p><button class="text-btn details-btn" data-game="Grand Theft Auto V" data-fa="جزئیات بازی ←" data-en="Game details →">جزئیات بازی ←</button></div>
+        </article>
+        <article class="game-card" data-category="adventure" data-search="red dead redemption رد دد">
+          <img src="images/rdr2.svg" alt="تصویر گرافیکی وسترن"><div class="card-body"><span class="tag">ADVENTURE</span><h3>Red Dead Redemption 2</h3><p data-fa="سفری داستانی در غرب وحشی." data-en="A story-driven journey through the Wild West.">سفری داستانی در غرب وحشی.</p><button class="text-btn details-btn" data-game="Red Dead Redemption 2" data-fa="جزئیات بازی ←" data-en="Game details →">جزئیات بازی ←</button></div>
+        </article>
+        <article class="game-card" data-category="action" data-search="cyberpunk سایبرپانک">
+          <img src="images/cyberpunk.svg" alt="تصویر گرافیکی آینده نئون"><div class="card-body"><span class="tag">ACTION / RPG</span><h3>Cyberpunk 2077</h3><p data-fa="به آینده‌ای پرنور و پرماجرا برو." data-en="Explore a neon-lit futuristic world.">به آینده‌ای پرنور و پرماجرا برو.</p><button class="text-btn details-btn" data-game="Cyberpunk 2077" data-fa="جزئیات بازی ←" data-en="Game details →">جزئیات بازی ←</button></div>
+        </article>
+        <article class="game-card" data-category="sports" data-search="ea fc 25 فوتبال">
+          <img src="images/fc25.svg" alt="تصویر گرافیکی فوتبال"><div class="card-body"><span class="tag">SPORTS</span><h3>EA SPORTS FC</h3><p data-fa="رقابت فوتبالی و ساخت تیم رؤیایی." data-en="Compete and build your dream team.">رقابت فوتبالی و ساخت تیم رؤیایی.</p><button class="text-btn details-btn" data-game="EA SPORTS FC" data-fa="جزئیات بازی ←" data-en="Game details →">جزئیات بازی ←</button></div>
+        </article>
+        <article class="game-card" data-category="action" data-search="call of duty کالاف دیوتی">
+          <img src="images/cod.svg" alt="تصویر گرافیکی اکشن تاکتیکی"><div class="card-body"><span class="tag">ACTION</span><h3>Call of Duty</h3><p data-fa="تجربه‌ای هیجان‌انگیز در دنیای اکشن." data-en="An intense experience in the action genre.">تجربه‌ای هیجان‌انگیز در دنیای اکشن.</p><button class="text-btn details-btn" data-game="Call of Duty" data-fa="جزئیات بازی ←" data-en="Game details →">جزئیات بازی ←</button></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden data-fa="بازی‌ای پیدا نشد." data-en="No games found.">بازی‌ای پیدا نشد.</p>
+    </section>
+
+    <section class="feature-row" id="news">
+      <div class="feature-copy">
+        <p class="eyebrow">LATEST UPDATE</p><h2 data-fa="دنیای گیم همیشه در حال تغییره" data-en="THE GAMING WORLD NEVER STOPS">دنیای گیم همیشه در حال تغییره</h2>
+        <p data-fa="این بخش برای خبرهای تازه، آپدیت‌ها و رویدادهای دنیای بازی آماده شده است. متن خبرها را می‌توانی بعداً از داخل فایل index.html تغییر بدهی." data-en="This section is ready for gaming news, updates and events. You can edit the sample text in index.html.">این بخش برای خبرهای تازه، آپدیت‌ها و رویدادهای دنیای بازی آماده شده است. متن خبرها را می‌توانی بعداً از داخل فایل index.html تغییر بدهی.</p>
+        <a href="#contact" class="primary-btn" data-fa="عضویت در خبرنامه" data-en="JOIN THE NEWSLETTER">عضویت در خبرنامه</a>
+      </div>
+      <div class="feature-art"><img src="images/hero-gaming.jpg" alt="پس‌زمینه سینمایی گیمینگ"></div>
+    </section>
+
+    <section class="section video-section" id="videos">
+      <div class="section-heading"><div><p class="eyebrow">WATCH & PLAY</p><h2 data-fa="ویدیوهای منتخب" data-en="FEATURED VIDEOS">ویدیوهای منتخب</h2></div></div>
+      <div class="video-placeholder"><span class="play">▶</span><div><h3 data-fa="جای ویدیوی بعدی تو اینجاست" data-en="YOUR NEXT VIDEO GOES HERE">جای ویدیوی بعدی تو اینجاست</h3><p data-fa="لینک ویدیوی دلخواهت را بعداً به این بخش اضافه کن." data-en="Add your video link to this section later.">لینک ویدیوی دلخواهت را بعداً به این بخش اضافه کن.</p></div></div>
+    </section>
+
+    <section class="newsletter" id="contact">
+      <div><p class="eyebrow">STAY IN THE LOOP</p><h2 data-fa="از اخبار جا نمون!" data-en="DON'T MISS THE NEWS!">از اخبار جا نمون!</h2><p data-fa="برای دریافت خبرهای جدید، ایمیلت را وارد کن." data-en="Enter your email to stay updated.">برای دریافت خبرهای جدید، ایمیلت را وارد کن.</p></div>
+      <form id="newsletterForm"><input type="email" required placeholder="ایمیل شما" data-placeholder-fa="ایمیل شما" data-placeholder-en="Your email"><button type="submit" data-fa="عضویت" data-en="Subscribe">عضویت</button></form>
+      <p class="form-message" id="formMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer id="about">
+    <a class="brand" href="#"><span class="brand-icon">🎮</span><span><strong>Game<span>Land</span></strong><small>YOUR WORLD. YOUR GAMES. YOUR NEWS.</small></span></a>
+    <p data-fa="GameLand؛ خانه‌ای برای علاقه‌مندان دنیای بازی." data-en="GameLand; a home for gaming fans.">GameLand؛ خانه‌ای برای علاقه‌مندان دنیای بازی.</p>
+    <small>© 2026 GameLand. <span data-fa="تمام حقوق محفوظ است." data-en="All rights reserved.">تمام حقوق محفوظ است.</span></small>
+  </footer>
+
+  <dialog id="gameDialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><p class="eyebrow">GAMELAND GAME GUIDE</p><h2 id="dialogTitle"></h2><p id="dialogText"></p><button class="primary-btn" id="dialogOk" data-fa="متوجه شدم" data-en="Got it">متوجه شدم</button></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
