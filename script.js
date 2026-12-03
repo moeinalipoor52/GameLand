@@ -164,3 +164,12 @@ function loadGameLandNews() {
 }
 
 loadGameLandNews();
+const newsletterForm = document.getElementById("newsletterForm");
+const newsletterMessage = document.getElementById("newsletterMessage");
+
+if (newsletterForm && newsletterMessage) {
+  newsletterForm.addEventListener("submit", function () {
+    newsletterMessage.textContent =
+      "درخواست ثبت شد. برای تأیید عضویت، صندوق ورودی و پوشه اسپم ایمیل خود را بررسی کنید.";
+  });
+}
