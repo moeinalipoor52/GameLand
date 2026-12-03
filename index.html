@@ -103,7 +103,41 @@
     <p class="empty-state">در حال دریافت آخرین اخبار...</p>
   </div>
 </section>
+<section class="section newsletter" id="newsletter">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">GAMELAND NEWSLETTER</p>
+      <h2>عضویت در خبرنامه GameLand</h2>
+      <p>با انتشار اخبار جدید، از طریق ایمیل باخبر شو.</p>
+    </div>
+  </div>
 
+  <form
+    id="newsletterForm"
+    action="https://script.google.com/macros/s/AKfycbwEXnzwWfRoSeQwMJmGXrRA5ejTnP_THagYH0VAFZ1BonTlcMPMmHq8kcHeIqcfD-M/exec"
+    method="POST"
+    target="newsletterFrame"
+  >
+    <input type="hidden" name="action" value="subscribe">
+
+    <input
+      type="email"
+      name="email"
+      placeholder="ایمیل خود را وارد کنید"
+      required
+    >
+
+    <label>
+      <input type="checkbox" required>
+      موافقم اخبار جدید GameLand برایم ایمیل شود.
+    </label>
+
+    <button type="submit">عضویت در خبرنامه</button>
+  </form>
+
+  <iframe name="newsletterFrame" hidden></iframe>
+  <p id="newsletterMessage"></p>
+</section>
   </main>
 
   <footer id="about">
